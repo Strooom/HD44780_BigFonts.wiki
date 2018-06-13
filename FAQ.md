@@ -9,4 +9,4 @@ A : Well, because they are better describing what they are... The HD44780 is the
 
 Q : Does your library support multiple fonts ?
 
-A : Yes, there are several fonts included, but in one project only one font is supported at a time. The reason is that the HD44780 only provides 8 user-defined characters, and a single font needs all 8. The scenario where you have multiple displays (which is supported by HD44780) and different fonts on each display is considered uncommon and thus is not supported. 
+A : Yes, there are several fonts included, but only one font per display can be used simultaneously. The reason is that the HD44780 only provides 8 user-defined characters, and a single font typically needs all 8.
